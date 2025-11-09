@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Ремесло — выпиливание лобзиком / Crafts — Jigsaw Art</title>
+<meta name="description" content="Ремесленные изделия — зеркала, панно, подносы, вешалки. Примеры работ, цены и заказ онлайн." />
+<meta name="keywords" content="лобзик, выпиливание, панно, зеркало, поднос, ручная работа" />
+<link rel="canonical" href="https://your-domain.example/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Ремесло — выпиливание лобзиком / Crafts — Jigsaw Art" />
+<meta property="og:description" content="Ремесленные изделия — зеркала, панно, подносы, вешалки. Примеры работ, цены и заказ онлайн." />
+<meta property="og:image" content="https://your-domain.example/preview.jpg" />
+
+<!-- Basic favicon (replace if you have one) -->
+<link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+
+<style>
+  /* Minimal warm palette, classic-minimal style */
+  :root{
+    --bg: #FBF7F2;
+    --card: #FFF;
+    --text: #2E2A24;
+    --muted: #7B6E63;
+    --accent: #C86B3A; /* warm terracotta */
+    --accent-2: #E8B89F;
+    --radius: 10px;
+    --max-width: 1100px;
+  }
+  html,body{height:100%;}
+  body{
+    margin:0;
+    font-family: Inter, "Segoe UI", Roboto, system-ui, -apple-system, "Helvetica Neue", Arial;
+    background:var(--bg);
+    color:var(--text);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    line-height:1.45;
+  }
+  .wrap{
+    max-width:var(--max-width);
+    margin:32px auto;
+    padding:24px;
+  }
+
+  header{
+    display:flex;
+    gap:16px;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:24px;
+  }
+  .brand{
+    display:flex;
+    gap:12px;
+    align-items:center;
+  }
+  .logo{
+    width:56px;
+    height:56px;
+    border-radius:12px;
+    background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-weight:700;
+    box-shadow:0 4px 12px rgba(0,0,0,0.06);
+  }
+  h1{
+    font-size:1.15rem;
+    margin:0;
+  }
+  .tag{
+    color:var(--muted);
+    font-size:0.9rem;
+  }
+
+  nav{
+    display:flex;
+    gap:12px;
+    align-items:center;
+  }
+  .social a{
+    text-decoration:none;
+    color:var(--muted);
+    font-size:0.95rem;
+  }
+  .lang-toggle{
+    display:flex;
+    gap:8px;
+    align-items:center;
+  }
+  .lang-toggle button{
+    background:transparent;
+    border:1px solid transparent;
+    padding:6px 8px;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:600;
+  }
+  .lang-toggle button.active{
+    border-color:var(--accent);
+    background:rgba(200,107,58,0.08);
+    color:var(--accent);
+  }
+
+  main{
+    display:grid;
+    grid-template-columns: 1fr 360px;
+    gap:24px;
+  }
+  @media(max-width:980px){
+    main{grid-template-columns:1fr; }
+  }
+
+  /* Gallery */
+  .gallery{
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:18px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.04);
+  }
+  .gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:16px;
+  }
+  @media(max-width:720px){ .gallery-grid{grid-template-columns:1fr;} }
+  .item{
+    display:flex;
+    gap:12px;
+    padding:12px;
+    border-radius:10px;
+    align-items:flex-start;
+    border:1px solid rgba(0,0,0,0.03);
+    background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.98));
+  }
+  .thumb{
+    width:96px;
+    height:96px;
+    border-radius:8px;
+    background:#eee;
+    flex:0 0 96px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+  }
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block;}
+  .meta h3{margin:0;font-size:1rem;}
+  .meta p{margin:6px 0 0 0;color:var(--muted);font-size:0.9rem;}
+  .price{
+    margin-top:8px;
+    font-weight:700;
+    color:var(--accent);
+  }
+
+  /* Order panel */
+  .order{
+    position:sticky;
+    top:24px;
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:18px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.04);
+  }
+  .order h2{margin:0 0 12px 0;font-size:1.05rem;}
+  label{display:block;margin-top:10px;font-size:0.9rem;color:var(--muted);}
+  input[type="text"], input[type="email"], select, textarea{
+    width:100%;
+    padding:10px 12px;
+    margin-top:6px;
+    border-radius:8px;
+    border:1px solid rgba(0,0,0,0.06);
+    font-size:0.95rem;
+    background:transparent;
+  }
+  textarea{min-height:96px;resize:vertical;}
+  .btn{
+    display:inline-block;
+    margin-top:12px;
+    padding:10px 14px;
+    border-radius:8px;
+    border:0;
+    cursor:pointer;
+    font-weight:700;
+    background:var(--accent);
+    color:white;
+  }
+  .note{font-size:0.85rem;color:var(--muted);margin-top:8px}
+
+  footer{
+    margin-top:28px;
+    padding-top:18px;
+    border-top:1px solid rgba(0,0,0,0.03);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+  }
+
+  /* small helpers */
+  .muted{color:var(--muted);font-size:0.9rem}
+  .success{color:green;margin-top:10px}
+  .error{color:#b00020;margin-top:10px}
+
+  /* accessible focus */
+  :focus{outline:3px solid rgba(200,107,58,0.18); outline-offset:2px;}
+</style>
+</head>
+<body>
+<div class="wrap" id="page">
+  <header>
+    <div class="brand">
+      <div class="logo" aria-hidden="true">R</div>
+      <div>
+        <h1 id="title">Ремесло — выпиливание лобзиком</h1>
+        <div class="tag" id="tagline">Зеркала • Панно • Подносы • Вешалки</div>
+      </div>
+    </div>
+
+    <nav>
+      <div class="social" aria-hidden="false">
+        <a id="instalink" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <span style="margin:0 6px;color:var(--muted)">•</span>
+        <a id="vklink" href="https://vk.com/" target="_blank" rel="noopener">VK</a>
+      </div>
+
+      <div class="lang-toggle" role="tablist" aria-label="Язык">
+        <button id="lang-ru" class="active" data-lang="ru">RU</button>
+        <button id="lang-en" data-lang="en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="gallery" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Галерея работ</h2>
+      <p class="muted" id="gallery-desc">Примеры работ, ориентировочные цены и срок изготовления.</p>
+
+      <div class="gallery-grid" id="gallery"></div>
+    </section>
+
+    <aside class="order" aria-labelledby="order-heading">
+      <h2 id="order-heading">Заказать / Contact</h2>
+      <p class="muted" id="order-desc">Выберите работу и оставьте заявку — мы свяжемся с вами.</p>
+
+      <form id="order-form">
+        <label for="name" id="label-name">Имя / Name</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="contact" id="label-contact">Email или телефон / Email or phone</label>
+        <input id="contact" name="contact" type="text" required />
+
+        <label for="work" id="label-work">Выбранная работа / Selected work</label>
+        <select id="work" name="work" required>
+          <!-- options inserted by JS -->
+        </select>
+
+        <label for="comment" id="label-comment">Комментарий / Comment</label>
+        <textarea id="comment" name="comment"></textarea>
+
+        <button class="btn" id="submit-btn" type="submit">Отправить / Send</button>
+
+        <div id="form-msg" aria-live="polite"></div>
+
+        <p class="note" id="privacy-note">Ваша контактная информация будет использована только для обработки заказа.</p>
+      </form>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="muted" id="footer-left">© <span id="year"></span> Ремесло — выпиливание лобзиком</div>
+    <div class="muted" id="footer-right">Двухъязычный статический сайт — легко редактировать</div>
+  </footer>
+</div>
+
+<!-- Structured Data for SEO (schema.org) -->
+<script type="application/ld+json" id="ld-json">
+{
+  "@context":"https://schema.org",
+  "@type":"HomeAndConstructionBusiness",
+  "name":"Ремесло — выпиливание лобзиком",
+  "description":"Ремесленные изделия — зеркала, панно, подносы, вешалки. Примеры работ, цены и заказ онлайн.",
+  "url":"https://your-domain.example/",
+  "sameAs":["https://instagram.com/","https://vk.com/"]
+}
+</script>
+
+<script>
+/* ========== Data: список работ (редактируется в одном месте) ========== 
+   Каждый объект: id, title_ru, title_en, price (строка), lead_time (строка), img (путь/URL)
+   Замените изображения на свои, достаточно положить в папку /images/ и указать пути.
+*/
+const worksData = [
+  {id: "w1", title_ru: "Зеркало «Классика»", title_en:"Mirror “Classic”", price:"3500 ₽", lead_time:"7–10 дней", img:"https://picsum.photos/seed/w1/800/800"},
+  {id: "w2", title_ru: "Панно «Лес»", title_en:"Panel “Forest”", price:"5200 ₽", lead_time:"10–14 дней", img:"https://picsum.photos/seed/w2/800/800"},
+  {id: "w3", title_ru: "Поднос малый", title_en:"Small Tray", price:"1800 ₽", lead_time:"5–7 дней", img:"https://picsum.photos/seed/w3/800/800"},
+  {id: "w4", title_ru: "Поднос большой", title_en:"Large Tray", price:"3000 ₽", lead_time:"7–10 дней", img:"https://picsum.photos/seed/w4/800/800"},
+  {id: "w5", title_ru: "Вешалка «Ветка»", title_en:"Coat Rack “Branch”", price:"2600 ₽", lead_time:"7–12 дней", img:"https://picsum.photos/seed/w5/800/800"},
+  {id: "w6", title_ru: "Зеркало резное", title_en:"Carved Mirror", price:"6200 ₽", lead_time:"14–21 день", img:"https://picsum.photos/seed/w6/800/800"},
+  {id: "w7", title_ru: "Панно «Геометрия»", title_en:"Panel “Geometry”", price:"4500 ₽", lead_time:"10–14 дней", img:"https://picsum.photos/seed/w7/800/800"},
+  {id: "w8", title_ru: "Ключница", title_en:"Key Holder", price:"1200 ₽", lead_time:"3–5 дней", img:"https://picsum.photos/seed/w8/800/800"},
+  {id: "w9", title_ru: "Подставка под кружку (набор)", title_en:"Coaster Set", price:"900 ₽", lead_time:"3–5 дней", img:"https://picsum.photos/seed/w9/800/800"},
+  {id: "w10", title_ru: "Панно-подарок", title_en:"Gift Panel", price:"5000 ₽", lead_time:"10–15 дней", img:"https://picsum.photos/seed/w10/800/800"}
+];
+
+const texts = {
+  ru:{
+    title: "Ремесло — выпиливание лобзиком",
+    tagline: "Зеркала • Панно • Подносы • Вешалки",
+    galleryHeading: "Галерея работ",
+    galleryDesc: "Примеры работ, ориентировочные цены и срок изготовления.",
+    orderHeading: "Заказать",
+    orderDesc: "Выберите работу и оставьте заявку — мы свяжемся с вами.",
+    nameLabel: "Имя",
+    contactLabel: "Email или телефон",
+    workLabel: "Выбранная работа",
+    commentLabel: "Комментарий",
+    sendBtn: "Отправить",
+    privacyNote: "Ваша контактная информация будет использована только для обработки заказа.",
+    footerLeft: "©",
+  },
+  en:{
+    title: "Crafts — Jigsaw Art",
+    tagline: "Mirrors • Panels • Trays • Racks",
+    galleryHeading: "Works Gallery",
+    galleryDesc: "Examples of works, approximate prices and lead times.",
+    orderHeading: "Order",
+    orderDesc: "Choose a work and leave a request — we'll contact you.",
+    nameLabel: "Name",
+    contactLabel: "Email or phone",
+    workLabel: "Selected work",
+    commentLabel: "Comment",
+    sendBtn: "Send",
+    privacyNote: "Your contact information will only be used to process the order.",
+    footerLeft: "©"
+  }
+};
+
+/* ========== Localization handling ========== */
+let currentLang = 'ru';
+const el = id => document.getElementById(id);
+
+function renderText(){
+  const t = texts[currentLang];
+  el('title').textContent = t.title;
+  el('tagline').textContent = t.tagline;
+  el('gallery-heading')?.replaceWith(createEl('h2',{id:'gallery-heading', text:t.galleryHeading}));
+  el('gallery-desc').textContent = t.galleryDesc;
+  el('order-heading').textContent = t.orderHeading;
+  el('order-desc').textContent = t.orderDesc;
+  el('label-name').textContent = t.nameLabel + " / " + texts['en'].nameLabel;
+  el('label-contact').textContent = t.contactLabel + " / " + texts['en'].contactLabel;
+  el('label-work').textContent = t.workLabel + " / " + texts['en'].workLabel;
+  el('label-comment').textContent = t.commentLabel + " / " + texts['en'].commentLabel;
+  el('submit-btn').textContent = (currentLang === 'ru') ? "Отправить / Send" : "Send / Отправить";
+  el('privacy-note').textContent = t.privacyNote;
+  el('footer-right').textContent = (currentLang==='ru') ? "Двухъязычный статический сайт — легко редактировать" : "Bilingual static site — easy to edit";
+}
+
+function createEl(tag, opts={}){
+  const e = document.createElement(tag);
+  if(opts.id) e.id = opts.id;
+  if(opts.text) e.textContent = opts.text;
+  return e;
+}
+
+/* ========== Render gallery and select options ========== */
+function renderGallery(){
+  const cont = el('gallery');
+  cont.innerHTML = '';
+  worksData.forEach(w=>{
+    const it = document.createElement('article');
+    it.className = 'item';
+    it.setAttribute('data-id', w.id);
+
+    const thumb = document.createElement('div');
+    thumb.className = 'thumb';
+    const img = document.createElement('img');
+    img.src = w.img;
+    img.alt = (currentLang==='ru') ? w.title_ru : w.title_en;
+    thumb.appendChild(img);
+
+    const meta = document.createElement('div');
+    meta.className = 'meta';
+    const h3 = document.createElement('h3');
+    h3.textContent = (currentLang==='ru') ? w.title_ru : w.title_en;
+    const p = document.createElement('p');
+    p.innerHTML = `<span class="price">${w.price}</span><br><span class="muted">${w.lead_time}</span>`;
+    meta.appendChild(h3);
+    meta.appendChild(p);
+
+    it.appendChild(thumb);
+    it.appendChild(meta);
+    cont.appendChild(it);
+  });
+
+  // fill select
+  const sel = el('work');
+  sel.innerHTML = '';
+  worksData.forEach(w=>{
+    const opt = document.createElement('option');
+    opt.value = w.id;
+    opt.textContent = `${(currentLang==='ru')?w.title_ru:w.title_en} — ${w.price}`;
+    sel.appendChild(opt);
+  });
+}
+
+/* ========== Language toggle handlers ========== */
+document.getElementById('lang-ru').addEventListener('click', ()=>{
+  currentLang = 'ru';
+  document.getElementById('lang-ru').classList.add('active');
+  document.getElementById('lang-en').classList.remove('active');
+  renderText();
+  renderGallery();
+});
+document.getElementById('lang-en').addEventListener('click', ()=>{
+  currentLang = 'en';
+  document.getElementById('lang-en').classList.add('active');
+  document.getElementById('lang-ru').classList.remove('active');
+  renderText();
+  renderGallery();
+});
+
+/* ========== Form submission (static-friendly) ========== */
+const FORM_ENDPOINT = "https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT"; 
+/* 
+  ЗАМЕНИТЕ на ваш реальный endpoint Formspree (или URL другого сервиса).
+  Для Formspree: создайте форму в https://formspree.io/ и получите /f/xxxxxx endpoint.
+  Если вы хотите использовать EmailJS или Netlify Forms — замените логику отправки.
+*/
+
+document.getElementById('order-form').addEventListener('submit', async (ev)=>{
+  ev.preventDefault();
+  const name = el('name').value.trim();
+  const contact = el('contact').value.trim();
+  const workId = el('work').value;
+  const comment = el('comment').value.trim();
+
+  const chosen = worksData.find(w=>w.id===workId);
+  const chosenTitle = (currentLang==='ru') ? chosen?.title_ru : chosen?.title_en;
+
+  // simple validation
+  if(!name || !contact || !workId){
+    el('form-msg').innerHTML = '<div class="error">Пожалуйста, заполните имя, контакт и выберите работу / Please fill name, contact and choose work.</div>';
+    return;
+  }
+
+  // Construct payload
+  const payload = {
+    "form-name": "order",
+    name, contact,
+    work: `${chosenTitle ?? workId} (${chosen?.price ?? ''})`,
+    comment
+  };
+
+  el('submit-btn').disabled = true;
+  el('submit-btn').textContent = (currentLang==='ru') ? "Отправка..." : "Sending...";
+
+  try{
+    const res = await fetch(FORM_ENDPOINT, {
+      method:'POST',
+      headers:{ 'Accept':'application/json', 'Content-Type':'application/json' },
+      body: JSON.stringify(payload)
+    });
+    if(res.ok){
+      el('form-msg').innerHTML = '<div class="success">'+((currentLang==='ru')?'Заявка отправлена. Мы свяжемся с вами.':'Order sent. We will contact you.')+'</div>';
+      document.getElementById('order-form').reset();
+    } else {
+      const txt = await res.text();
+      el('form-msg').innerHTML = '<div class="error">Ошибка отправки. Попробуйте позже. / Send error. Try later.</div>';
+      console.error('Form error', res.status, txt);
+    }
+  }catch(err){
+    console.error(err);
+    el('form-msg').innerHTML = '<div class="error">Не удалось отправить запрос. Проверьте подключение / Could not send request.</div>';
+  } finally {
+    el('submit-btn').disabled = false;
+    el('submit-btn').textContent = (currentLang==='ru') ? "Отправить / Send" : "Send / Отправить";
+  }
+});
+
+/* ========== Init page ========== */
+document.addEventListener('DOMContentLoaded', ()=>{
+  el('year').textContent = new Date().getFullYear();
+  el('instalink').href = "https://instagram.com/YOUR_PROFILE"; // замените
+  el('vklink').href = "https://vk.com/YOUR_PROFILE"; // замените
+  renderText();
+  renderGallery();
+});
+</script>
+</body>
+</html>
